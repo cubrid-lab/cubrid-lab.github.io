@@ -1,3 +1,8 @@
+---
+title: Contribute to CUBRID Lab open-source projects
+description: Find CUBRID Lab repositories, report bugs, improve documentation and examples, and contribute to open-source database drivers, ORMs and tools.
+---
+
 # Community
 
 ## How we work
@@ -25,6 +30,9 @@ Every cubrid-lab repository follows the same development cycle:
   `THIRD_PARTY_LICENSES.md`, NOTICE, and SPDX SBOMs attached to releases.
 
 ## Ways to contribute
+
+New to CUBRID Lab? Browse the [GitHub repositories](https://github.com/orgs/cubrid-lab/repositories) and [package catalog](packages.md) to choose a language or tool. Read the selected repository's `CONTRIBUTING.md` and check existing issues and pull requests before starting. You can also report a missing example or unclear documentation without writing code.
+
 
 - **Report bugs** — open an issue with a reproduction case; the cookbook's
   runnable examples are a good starting point for isolating behavior.
