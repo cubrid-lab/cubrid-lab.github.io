@@ -1,4 +1,11 @@
+---
+title: Connect to CUBRID with Python, SQLAlchemy and MCP
+description: Install the pycubrid database driver or SQLAlchemy dialect, run a CUBRID Python example, or connect an AI client using the CUBRID MCP server.
+---
+
 # Get Started
+
+To connect to CUBRID from Python, use `pycubrid` for DB-API access or `sqlalchemy-cubrid` for SQLAlchemy. To explore runnable application examples, use the Python cookbook. For AI clients that support Model Context Protocol (MCP), use the CUBRID MCP server. Check each project's documentation for supported versions and limitations.
 
 Pick the path that matches your stack. All examples assume a reachable
 CUBRID broker (default port `33000`).
