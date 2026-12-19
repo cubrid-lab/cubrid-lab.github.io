@@ -66,6 +66,14 @@ Python driver died in 2014. We rebuilt the entire stack.
 
 </div>
 
+## Awards & Recognition
+
+[![2026 Open Source Developer Contest - Bronze Award](https://img.shields.io/badge/2026_Open_Source_Developer_Contest-Bronze_Award-93602F?style=flat)](https://www.oss.kr/pages/10/4716)
+
+The CUBRID Lab Python ecosystem received the Bronze Award (CUBRID CEO Award) at Korea's 2026 Open Source Developer Contest (2026 오픈소스 개발자대회). The award recognizes the community's work across pycubrid, sqlalchemy-cubrid, cubrid-mcp-server, and cubrid-cookbook-python.
+
+[Official award announcement](https://www.oss.kr/pages/10/4716)
+
 ## Why you can trust it
 
 <div class="cubrid-stats" markdown>
