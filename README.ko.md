@@ -43,6 +43,7 @@ CUBRID Lab 패키지를 릴리스하지 않는다. 패키지 릴리스는 각 �
 
 | 머지 | 변경 | 작성자 |
 |---|---|---|
+| 2026-12-28 | **정정:** Python 프로젝트 네 개를 모두 안정 버전으로 소개하고, Python 3.10을 지원 버전으로 적고, 날짜 없는 수치와 공개된 실행 기록이 없는 +588% 수치를 보여 주던 내용을 고침. 이제 각 프로젝트가 스스로 밝힌 상태를 근거 링크와 함께 표시 ([#40](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/40)) | @yeongseon |
 | 2026-12-19 | 홈 화면에 공모전 수상 내역 추가 ([#33](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/33)) | @yeongseon |
 | 2026-12-10 | 시작하기와 커뮤니티 페이지의 검색 설명, `robots.txt` 추가 ([#37](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/37)) | @yeongseon |
 | 2026-10-25 | CUBRID Lab 엠블럼을 사이트 로고와 파비콘으로 적용 ([#14](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/14)) | @yeongseon |
