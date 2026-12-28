@@ -39,7 +39,7 @@ TypeScript packages on npm, and Rust and Go clients in development.
 
     [:octicons-arrow-right-24: Documentation](https://cubrid-lab.github.io/sqlalchemy-cubrid/)
     · [:octicons-mark-github-16:](https://github.com/cubrid-lab/sqlalchemy-cubrid)
-    · `pip install sqlalchemy-cubrid`
+    · `pip install "sqlalchemy-cubrid[pycubrid]"`
 
 -   :material-book-open-variant:{ .lg .middle } **cubrid-cookbook-python**
 
@@ -90,6 +90,11 @@ version or a feature:
 - **cubrid-client**: [support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md)
 - **drizzle-cubrid**: [compatibility](https://github.com/cubrid-lab/drizzle-cubrid/blob/main/docs/COMPATIBILITY.md)
 - **cubrid-rs**: [verified server support](https://github.com/cubrid-lab/cubrid-rs#verified-server-support)
+- **cubrid-go, gorm-cubrid and sea-orm-cubrid**: no support matrix. Their CI
+  ([cubrid-go](https://github.com/cubrid-lab/cubrid-go/blob/main/.github/workflows/ci.yml),
+  [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid/blob/main/.github/workflows/ci.yml),
+  [sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid/blob/main/.github/workflows/ci.yml))
+  tests CUBRID 11.4 only
 
 ## Get started in 30 seconds
 
@@ -115,7 +120,7 @@ More paths — SQLAlchemy, cookbook examples, MCP — on the
 | Python | pycubrid, sqlalchemy-cubrid | Stable, on PyPI |
 | Python | cubrid-mcp-server | Beta, on PyPI |
 | Python | cubrid-cookbook-python | Examples; not a package |
-| TypeScript | cubrid-client | 1.x, on npm |
+| TypeScript | cubrid-client | 1.x, on npm; not certified as production-ready |
 | TypeScript | drizzle-cubrid | Before 1.0, on npm |
 | Go | cubrid-go (`database/sql`), gorm-cubrid | In progress, before 1.0 |
 | Rust | cubrid-rs (protocol, client, tokio, pool) | In progress, not on crates.io |

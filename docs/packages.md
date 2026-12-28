@@ -75,14 +75,14 @@ Neither project is on crates.io yet.
 | Repository | Current state |
 |---|---|
 | [cubrid-rs](https://github.com/cubrid-lab/cubrid-rs) | CAS protocol codec and clients — workspace with `cubrid-protocol`, `cubrid-client` (sync), `cubrid-tokio` (async), `cubrid-pool` (connection pool). Before 1.0. See its [verified server support](https://github.com/cubrid-lab/cubrid-rs#verified-server-support) |
-| [sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid) | Experimental SeaORM adapter, **development paused**. Statements run on CUBRID, but SeaORM's **MySQL** generator writes the SQL, so valid CUBRID SQL is not guaranteed. A CUBRID-native SeaORM backend does not exist yet |
+| [sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid) | Experimental SeaORM adapter, **development paused**. Statements run on CUBRID, but SeaORM's **MySQL** generator writes the SQL, so valid CUBRID SQL is not guaranteed. A CUBRID-native SeaORM backend does not exist yet. CI runs a small live suite on CUBRID 11.4 only |
 
 ## Go — in progress
 
 | Repository | Current state |
 |---|---|
-| [cubrid-go](https://github.com/cubrid-lab/cubrid-go) | Pure-Go `database/sql` driver for CUBRID, before 1.0. The repository also holds a GORM dialector as a separate Go module |
-| [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid) | GORM dialect for CUBRID on top of cubrid-go, before 1.0 |
+| [cubrid-go](https://github.com/cubrid-lab/cubrid-go) | Pure-Go `database/sql` driver for CUBRID, before 1.0. CI tests CUBRID 11.4 only; other server versions are unverified. The repository also holds a GORM dialector as a separate Go module |
+| [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid) | GORM dialect for CUBRID on top of cubrid-go, before 1.0. CI tests CUBRID 11.4 only; other server versions are unverified |
 
 ## TypeScript — in progress
 
@@ -90,8 +90,8 @@ Both packages are on npm.
 
 | Repository | Current state |
 |---|---|
-| [cubrid-client](https://github.com/cubrid-lab/cubrid-client) | Node.js client that speaks the CAS protocol over TCP, 1.x with semantic versioning. Node.js 18 or later; see the [support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md) for server versions |
-| [drizzle-cubrid](https://github.com/cubrid-lab/drizzle-cubrid) | Community Drizzle ORM adapter, before 1.0 and not yet signed off for production use. The main entry generates CUBRID SQL itself. In 0.4.x the deprecated `drizzle-cubrid/legacy` entry still uses Drizzle's **MySQL** classes. Drizzle Kit is not supported, and the migrator is experimental |
+| [cubrid-client](https://github.com/cubrid-lab/cubrid-client) | Node.js client that speaks the CAS protocol over TCP, 1.x with semantic versioning; not certified as production-ready. Node.js 18 or later; see the [support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md) for server versions |
+| [drizzle-cubrid](https://github.com/cubrid-lab/drizzle-cubrid) | Community Drizzle ORM adapter, before 1.0 and not yet signed off for production use. The main entry generates CUBRID SQL itself. In 0.4.x the deprecated `drizzle-cubrid/legacy` entry still uses Drizzle's **MySQL** classes. Drizzle Kit is not supported, and the migrator is experimental. CI tests CUBRID 11.2 and 11.4 ([compatibility](https://github.com/cubrid-lab/drizzle-cubrid/blob/main/docs/COMPATIBILITY.md)) |
 
 ## Tooling
 

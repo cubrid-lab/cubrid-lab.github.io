@@ -8,7 +8,7 @@
 | sqlalchemy-cubrid | Python | **Stable** | On PyPI; Python 3.11 or later; CUBRID 10.2–11.4 |
 | cubrid-mcp-server | Python | Beta | On PyPI; read-only by default, write mode is opt-in |
 | cubrid-cookbook-python | Python | Examples | Not a package; CI runs on CUBRID 11.2 and 11.4 |
-| cubrid-client | TypeScript | 1.x | On npm; Node.js client |
+| cubrid-client | TypeScript | 1.x | On npm; Node.js client; not certified as production-ready |
 | drizzle-cubrid | TypeScript | In progress | On npm, before 1.0; generates CUBRID SQL, migrator experimental |
 | cubrid-go | Go | In progress | Before 1.0; `database/sql` driver |
 | gorm-cubrid | Go | In progress | Before 1.0; GORM dialect |
@@ -34,7 +34,9 @@ support documents.
 
 pycubrid checks a connection with the protocol's own ping (`CHECK_CAS`) instead
 of a `SELECT 1`. A [paired test on April 22, 2026](https://github.com/cubrid-lab/cubrid-benchmark/tree/main/experiments/orm-overhead#2026-04-22-native-ping-hot-path)
-compared the two on the same installed versions:
+compared the two on the same installed versions: pycubrid 1.3.2,
+sqlalchemy-cubrid 1.4.2, SQLAlchemy 2.0.48 and CUBRID 11.2. Later releases were
+not measured:
 
 | Workload | Median throughput change |
 |---|---|

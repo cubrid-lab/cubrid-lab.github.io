@@ -38,7 +38,7 @@ Full reference: [pycubrid documentation](https://cubrid-lab.github.io/pycubrid/)
 ## SQLAlchemy 2.0
 
 ```bash
-pip install sqlalchemy-cubrid
+pip install "sqlalchemy-cubrid[pycubrid]"
 ```
 
 ```python
