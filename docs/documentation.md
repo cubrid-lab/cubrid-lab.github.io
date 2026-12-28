@@ -1,9 +1,9 @@
 # Documentation
 
 Each package ships its own documentation site, versioned and deployed from
-its repository. This page is the hub — start with the stable Python stack.
+its repository. This page is the hub.
 
-## Python — stable
+## Python
 
 <div class="grid cards" markdown>
 
@@ -29,8 +29,8 @@ its repository. This page is the hub — start with the stable Python stack.
 
     ---
 
-    75 runnable examples, 7 production templates, nightly
-    golden-test pipeline.
+    Runnable examples and application templates, with the
+    verification status of each group.
 
     [:octicons-arrow-right-24: cubrid-lab.github.io/cubrid-cookbook-python](https://cubrid-lab.github.io/cubrid-cookbook-python/)
 
@@ -38,8 +38,8 @@ its repository. This page is the hub — start with the stable Python stack.
 
     ---
 
-    12 MCP tools, read-only safety whitelist, domain knowledge packs,
-    expert prompts.
+    Tools, resources and prompts, configuration, the security
+    model and opt-in write mode.
 
     [:octicons-arrow-right-24: cubrid-lab.github.io/cubrid-mcp-server](https://cubrid-lab.github.io/cubrid-mcp-server/)
 
@@ -47,8 +47,8 @@ its repository. This page is the hub — start with the stable Python stack.
 
 ## Rust / Go / TypeScript — in progress
 
-Documentation sites for these stacks are not yet published. Track progress
-in the package catalog:
+These projects have no documentation site yet; their documentation is in the
+repositories. The package catalog links them and states what works today:
 
 - [Rust packages](packages.md#rust-in-progress) — cubrid-rs workspace, sea-orm-cubrid
 - [Go packages](packages.md#go-in-progress) — cubrid-go, gorm-cubrid

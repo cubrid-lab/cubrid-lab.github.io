@@ -13,9 +13,8 @@ Every cubrid-lab repository follows the same development cycle:
    describes the problem and the proposed solution.
 2. **Pull request** — implementation lands as a PR referencing the issue.
    PRs are reviewed by a maintainer; nothing is auto-merged.
-3. **CI gates** — lint, type checks, tests (including live-database
-   matrices), coverage floors, and documentation-sync checks must pass
-   before merge.
+3. **CI gates** — the checks that the repository requires, such as lint, type
+   checks and tests, must pass before merge.
 4. **Human releases** — version bumps and registry publications are
    performed by maintainers from a single-source changelog.
 

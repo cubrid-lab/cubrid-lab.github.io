@@ -46,7 +46,7 @@ from sqlalchemy import create_engine, text
 
 engine = create_engine(
     "cubrid+pycubrid://dba:@localhost:33000/testdb",
-    pool_pre_ping=True,  # +588% throughput under connection churn
+    pool_pre_ping=True,  # replace a dead connection at checkout
 )
 
 with engine.connect() as conn:
@@ -94,8 +94,10 @@ Add to any MCP client (Claude Desktop, VS Code, …):
 ```
 
 Then ask in natural language: *"Show me the top 5 departments by document
-count."* The server enforces a read-only whitelist by default — SELECT,
-JOIN, and CTE queries pass; UPDATE/DELETE/DROP and multi-statement injections
-are blocked.
+count."* By default the server accepts only read statements and refuses
+`UPDATE`, `DELETE`, `DROP` and several statements in one call. These checks are
+a guardrail, not a security boundary: for real data, replace `dba` with a user
+that has `SELECT` on only the tables the model needs
+([security model](https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/SECURITY_MODEL.md)).
 
 Full reference: [cubrid-mcp-server documentation](https://cubrid-lab.github.io/cubrid-mcp-server/)

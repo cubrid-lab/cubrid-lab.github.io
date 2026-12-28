@@ -4,21 +4,21 @@
 
 | Package | Language | Status | Notes |
 |---|---|---|---|
-| pycubrid | Python | **Stable** | On PyPI; 16 releases; Python 3.10–3.14 × CUBRID 10.2–11.4 |
-| sqlalchemy-cubrid | Python | **Stable** | On PyPI; 19 releases; official SQLAlchemy test suite integrated |
-| cubrid-mcp-server | Python | **Stable** | On PyPI; read-only whitelist; domain knowledge packs |
-| cubrid-cookbook-python | Python | **Stable** | 75 examples; nightly golden runs on live servers |
-| cubrid-rs | Rust | In progress | Workspace: protocol, sync client, tokio, pool |
-| sea-orm-cubrid | Rust | In progress | SeaORM dialect |
-| cubrid-go | Go | In progress | `database/sql` driver |
-| gorm-cubrid | Go | In progress | GORM dialect |
-| cubrid-client | TypeScript | In progress | Node.js client |
-| drizzle-cubrid | TypeScript | In progress | Drizzle ORM dialect |
+| pycubrid | Python | **Stable** | On PyPI; Python 3.11 or later; CUBRID 10.2–11.4 |
+| sqlalchemy-cubrid | Python | **Stable** | On PyPI; Python 3.11 or later; CUBRID 10.2–11.4 |
+| cubrid-mcp-server | Python | Beta | On PyPI; read-only by default, write mode is opt-in |
+| cubrid-cookbook-python | Python | Examples | Not a package; CI runs on CUBRID 11.2 and 11.4 |
+| cubrid-client | TypeScript | 1.x | On npm; Node.js client |
+| drizzle-cubrid | TypeScript | In progress | On npm, before 1.0; generates CUBRID SQL, migrator experimental |
+| cubrid-go | Go | In progress | Before 1.0; `database/sql` driver |
+| gorm-cubrid | Go | In progress | Before 1.0; GORM dialect |
+| cubrid-rs | Rust | In progress | Not on crates.io; protocol, sync client, tokio, pool |
+| sea-orm-cubrid | Rust | Paused | Uses SeaORM's MySQL SQL generator; no CUBRID-native backend |
 
-Stable means: published to a package registry, documented, CI-gated on live
-databases, and covered by the release process (changelog, SBOM, semantic
-versioning). In-progress repositories follow the same playbook but have not
-reached that bar yet — they are not advertised as production-ready.
+States as documented by each repository on December 28, 2026. Stable is what the
+package itself declares on PyPI. Publication on a registry or passing CI alone
+does not make a project ready for production; [Packages](packages.md) links the
+support documents.
 
 ## Direction
 
@@ -32,15 +32,18 @@ reached that bar yet — they are not advertised as production-ready.
 
 ## Performance focus
 
-Current verified optimizations (documented, reproducible via
-[cubrid-benchmark](https://github.com/cubrid-lab/cubrid-benchmark)):
+pycubrid checks a connection with the protocol's own ping (`CHECK_CAS`) instead
+of a `SELECT 1`. A [paired test on April 22, 2026](https://github.com/cubrid-lab/cubrid-benchmark/tree/main/experiments/orm-overhead#2026-04-22-native-ping-hot-path)
+compared the two on the same installed versions:
 
-| Optimization | Result |
+| Workload | Median throughput change |
 |---|---|
-| Native ping (CHECK_CAS) | +280% throughput |
-| SQLAlchemy `pool_pre_ping` | +588% throughput |
-| Bulk insert (1,000 rows) | 12.3% faster |
-| Query select-all | 19.9% faster |
+| Ping alone | +279.9% |
+| SQLAlchemy Core: check out with `pool_pre_ping`, select one row | +108.2% |
+| SQLAlchemy ORM: open a session with `pool_pre_ping`, select one row | +42.1% |
+
+The test pings on every operation. An application that keeps a connection for
+several statements gains less.
 
 Further driver-level optimization is tracked in each repository's issue
 tracker and milestones (e.g. [pycubrid milestones](https://github.com/cubrid-lab/pycubrid/milestones)).
