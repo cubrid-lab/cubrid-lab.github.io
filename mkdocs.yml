@@ -1,9 +1,9 @@
 site_name: CUBRID Lab
 site_url: https://cubrid-lab.github.io/
 site_description: >-
-  Open-source client ecosystem for CUBRID — mature Python packages
-  (pycubrid, sqlalchemy-cubrid, cookbook, MCP server) plus Rust, Go, and
-  TypeScript drivers in active development.
+  Open-source client ecosystem for CUBRID: a Python driver, SQLAlchemy
+  dialect, cookbook and MCP server, a TypeScript client, and Go and Rust
+  clients in development.
 repo_url: https://github.com/cubrid-lab/cubrid-lab.github.io
 repo_name: cubrid-lab/cubrid-lab.github.io
 edit_uri: edit/main/docs/

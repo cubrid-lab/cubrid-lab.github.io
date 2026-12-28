@@ -2,26 +2,23 @@
 
 **cubrid-lab** is an independent open-source organization building modern
 client tooling for [CUBRID](https://www.cubrid.org/), the Apache-2.0
-licensed open-source RDBMS with strong adoption in the Korean public
-sector.
+licensed open-source RDBMS.
 
 ## Why this exists
 
-CUBRID powers a significant share of Korean public-sector information
-systems (industry surveys estimate thousands of instances), yet its client
-ecosystem has historically been thin: the official Python driver's final
-release shipped in 2014, and higher-level integrations were sparse. Teams
-maintaining CUBRID-based systems were effectively locked out of the modern
-data stack — ORMs, web frameworks, analytics tooling, and AI agents.
+The latest release of the [CUBRID-Python](https://pypi.org/project/CUBRID-Python/#history)
+driver on PyPI is from 2014, and integrations with current ORMs, web frameworks
+and AI tools were sparse. That made it hard to use a CUBRID database from a
+modern application.
 
-cubrid-lab closes that gap with a complete, tested, documented client
-ecosystem, starting with Python (stable and published) and expanding to
-Rust, Go, and TypeScript.
+cubrid-lab works on that gap with tested, documented clients. The Python driver
+and SQLAlchemy dialect are stable; the [package catalog](packages.md) shows how
+far the MCP server and the TypeScript, Go and Rust projects are.
 
 ## What we optimize for
 
-- **Correctness over speed of shipping** — every change passes live-database
-  CI matrices and coverage floors before merge.
+- **Correctness over speed of shipping** — each repository tests against live
+  CUBRID servers and documents which versions that covers.
 - **Runnable truth** — claims are backed by runnable examples and
   reproducible benchmarks, not marketing copy.
 - **Accessibility** — bilingual documentation (English canonical, Korean

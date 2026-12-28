@@ -3,10 +3,8 @@
 # :material-database-search: CUBRID Lab
 
 <p class="cubrid-tagline" markdown>
-**Open-source client ecosystem for CUBRID** — mature Python packages on PyPI,
-with Rust, Go, and TypeScript clients in active development.
-CUBRID runs a large share of Korean public-sector systems, yet its official
-Python driver died in 2014. We rebuilt the entire stack.
+**Open-source client ecosystem for CUBRID**: Python packages on PyPI,
+TypeScript packages on npm, and Rust and Go clients in development.
 </p>
 
 <div class="cubrid-hero-actions" markdown>
@@ -17,7 +15,7 @@ Python driver died in 2014. We rebuilt the entire stack.
 
 </div>
 
-## The Python ecosystem — stable and on PyPI
+## The Python ecosystem { #the-python-ecosystem-stable-and-on-pypi }
 
 <div class="grid cards" markdown>
 
@@ -26,7 +24,7 @@ Python driver died in 2014. We rebuilt the entire stack.
     ---
 
     Pure-Python DB-API 2.0 driver speaking the CAS wire protocol.
-    No C extensions, no compiler, zero dependencies.
+    No C extensions, no compiler. Stable, on PyPI.
 
     [:octicons-arrow-right-24: Documentation](https://cubrid-lab.github.io/pycubrid/)
     · [:octicons-mark-github-16:](https://github.com/cubrid-lab/pycubrid)
@@ -36,19 +34,21 @@ Python driver died in 2014. We rebuilt the entire stack.
 
     ---
 
-    SQLAlchemy 2.0 dialect — schema reflection, `MERGE`, native `ENUM`,
-    Alembic migrations. Official SQLAlchemy test suite integrated.
+    SQLAlchemy 2.0 and 2.1 dialect with schema reflection, `MERGE`, native
+    `ENUM` and Alembic migrations. Stable, on PyPI.
 
     [:octicons-arrow-right-24: Documentation](https://cubrid-lab.github.io/sqlalchemy-cubrid/)
     · [:octicons-mark-github-16:](https://github.com/cubrid-lab/sqlalchemy-cubrid)
-    · `pip install sqlalchemy-cubrid`
+    · `pip install "sqlalchemy-cubrid[pycubrid]"`
 
 -   :material-book-open-variant:{ .lg .middle } **cubrid-cookbook-python**
 
     ---
 
-    75 runnable examples + 7 production templates (FastAPI, Django,
-    Streamlit, Celery, AI agent). 45 examples verified nightly on live servers.
+    Runnable examples and application templates (FastAPI, Flask, Django,
+    Streamlit, Celery, AI agent). The
+    [support matrix](https://github.com/cubrid-lab/cubrid-cookbook-python/blob/main/SUPPORT_MATRIX.md)
+    says which ones run against live servers in CI.
 
     [:octicons-arrow-right-24: Documentation](https://cubrid-lab.github.io/cubrid-cookbook-python/)
     · [:octicons-mark-github-16:](https://github.com/cubrid-lab/cubrid-cookbook-python)
@@ -57,8 +57,10 @@ Python driver died in 2014. We rebuilt the entire stack.
 
     ---
 
-    The first publicly available CUBRID MCP server. 12 tools behind a
-    read-only safety whitelist, with LLM domain-knowledge packs.
+    Model Context Protocol server for CUBRID. Read-only by default; the
+    `execute_write` tool exists only when you
+    [turn write mode on](https://github.com/cubrid-lab/cubrid-mcp-server#write-mode-opt-in).
+    Beta, on PyPI.
 
     [:octicons-arrow-right-24: Documentation](https://cubrid-lab.github.io/cubrid-mcp-server/)
     · [:octicons-mark-github-16:](https://github.com/cubrid-lab/cubrid-mcp-server)
@@ -74,52 +76,25 @@ The CUBRID Lab Python ecosystem received the Bronze Award (CUBRID CEO Award) at 
 
 [Official award announcement](https://www.oss.kr/pages/10/4716)
 
-## Why you can trust it
+## How the projects are verified { #why-you-can-trust-it }
 
-<div class="cubrid-stats" markdown>
+Each repository records what its tests cover. Start there before you rely on a
+version or a feature:
 
-<div class="cubrid-stat" markdown>
-**2,200**
-
-<span>tests</span>
-</div>
-
-<div class="cubrid-stat" markdown>
-**20**
-
-<span>live CI combinations</span>
-</div>
-
-<div class="cubrid-stat" markdown>
-**95%**
-
-<span>coverage floor</span>
-</div>
-
-<div class="cubrid-stat" markdown>
-**450**
-
-<span>merged PRs</span>
-</div>
-
-<div class="cubrid-stat" markdown>
-**35**
-
-<span>PyPI releases</span>
-</div>
-
-<div class="cubrid-stat" markdown>
-**MIT**
-
-<span>licensed + SBOM</span>
-</div>
-
-</div>
-
-Every change passes an automated quality gate before merge — `mypy --strict`
-at zero errors, property-based testing, API-compatibility baselines, nightly
-golden runs, and CI on live databases across
-Python 3.10–3.14 × CUBRID 10.2–11.4.
+- **pycubrid**: [support matrix](https://github.com/cubrid-lab/pycubrid/blob/main/docs/SUPPORT_MATRIX.md)
+  and [CI policy](https://github.com/cubrid-lab/pycubrid/blob/main/docs/CI_POLICY.md)
+- **sqlalchemy-cubrid**: [support matrix](https://github.com/cubrid-lab/sqlalchemy-cubrid/blob/main/docs/SUPPORT_MATRIX.md)
+  and [CI policy](https://github.com/cubrid-lab/sqlalchemy-cubrid/blob/main/docs/CI_POLICY.md)
+- **cubrid-cookbook-python**: [support matrix](https://github.com/cubrid-lab/cubrid-cookbook-python/blob/main/SUPPORT_MATRIX.md)
+- **cubrid-mcp-server**: [security model](https://github.com/cubrid-lab/cubrid-mcp-server/blob/main/docs/SECURITY_MODEL.md)
+- **cubrid-client**: [support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md)
+- **drizzle-cubrid**: [compatibility](https://github.com/cubrid-lab/drizzle-cubrid/blob/main/docs/COMPATIBILITY.md)
+- **cubrid-rs**: [verified server support](https://github.com/cubrid-lab/cubrid-rs#verified-server-support)
+- **cubrid-go, gorm-cubrid and sea-orm-cubrid**: no support matrix. Their CI
+  ([cubrid-go](https://github.com/cubrid-lab/cubrid-go/blob/main/.github/workflows/ci.yml),
+  [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid/blob/main/.github/workflows/ci.yml),
+  [sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid/blob/main/.github/workflows/ci.yml))
+  tests CUBRID 11.4 only
 
 ## Get started in 30 seconds
 
@@ -142,10 +117,14 @@ More paths — SQLAlchemy, cookbook examples, MCP — on the
 
 | Language | Packages | Status |
 |---|---|---|
-| Python | pycubrid, sqlalchemy-cubrid, cookbook, MCP server | ![stable](https://img.shields.io/badge/status-stable-brightgreen) |
-| Rust | cubrid-rs (protocol, client, tokio, pool), sea-orm-cubrid | ![in progress](https://img.shields.io/badge/status-in%20progress-orange) |
-| Go | cubrid-go (database/sql), gorm-cubrid | ![in progress](https://img.shields.io/badge/status-in%20progress-orange) |
-| TypeScript | cubrid-client, drizzle-cubrid | ![in progress](https://img.shields.io/badge/status-in%20progress-orange) |
+| Python | pycubrid, sqlalchemy-cubrid | Stable, on PyPI |
+| Python | cubrid-mcp-server | Beta, on PyPI |
+| Python | cubrid-cookbook-python | Examples; not a package |
+| TypeScript | cubrid-client | 1.x, on npm; not certified as production-ready |
+| TypeScript | drizzle-cubrid | Before 1.0, on npm |
+| Go | cubrid-go (`database/sql`), gorm-cubrid | In progress, before 1.0 |
+| Rust | cubrid-rs (protocol, client, tokio, pool) | In progress, not on crates.io |
+| Rust | sea-orm-cubrid | Experimental, development paused |
 
-See [Packages](packages.md) for the full catalog and [Roadmap](roadmap.md)
-for the maturity matrix.
+See [Packages](packages.md) for what each one supports today and
+[Roadmap](roadmap.md) for the maturity matrix.
