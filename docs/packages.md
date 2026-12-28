@@ -6,7 +6,7 @@ repository documents as of December 28, 2026. "Published" means that you can
 install it, not that it is ready for production; read the linked support
 documents for that.
 
-## Python
+## Python { #python-stable-on-pypi }
 
 ### pycubrid
 

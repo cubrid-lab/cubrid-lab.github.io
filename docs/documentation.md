@@ -3,7 +3,7 @@
 Each package ships its own documentation site, versioned and deployed from
 its repository. This page is the hub.
 
-## Python
+## Python { #python-stable }
 
 <div class="grid cards" markdown>
 

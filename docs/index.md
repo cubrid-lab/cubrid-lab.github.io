@@ -15,7 +15,7 @@ TypeScript packages on npm, and Rust and Go clients in development.
 
 </div>
 
-## The Python ecosystem
+## The Python ecosystem { #the-python-ecosystem-stable-and-on-pypi }
 
 <div class="grid cards" markdown>
 
@@ -76,7 +76,7 @@ The CUBRID Lab Python ecosystem received the Bronze Award (CUBRID CEO Award) at 
 
 [Official award announcement](https://www.oss.kr/pages/10/4716)
 
-## How the projects are verified
+## How the projects are verified { #why-you-can-trust-it }
 
 Each repository records what its tests cover. Start there before you rely on a
 version or a feature:
