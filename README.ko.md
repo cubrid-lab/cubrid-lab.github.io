@@ -39,13 +39,15 @@ CUBRID Lab 패키지를 릴리스하지 않는다. 패키지 릴리스는 각 �
 - **실제 게시된 내용:** [docs 워크플로](https://github.com/cubrid-lab/cubrid-lab.github.io/actions/workflows/docs.yml?query=branch%3Amain+is%3Asuccess)의
   가장 최근 성공 실행. 배포한 커밋이 표시된다. 머지된 변경은 이 실행이 끝나야 게시된다.
 
-독자가 보는 내용에 영향을 준 변경:
+독자가 보는 내용에 영향을 준 주요 변경:
 
 | 머지 | 변경 | 작성자 |
 |---|---|---|
 | 2026-12-19 | 홈 화면에 공모전 수상 내역 추가 ([#33](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/33)) | @yeongseon |
 | 2026-12-10 | 시작하기와 커뮤니티 페이지의 검색 설명, `robots.txt` 추가 ([#37](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/37)) | @yeongseon |
+| 2026-10-25 | CUBRID Lab 엠블럼을 사이트 로고와 파비콘으로 적용 ([#14](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/14)) | @yeongseon |
 | 2026-09-13 | **정정:** 시작하기의 SQLAlchemy 예제 URL을 `cubrid+cubrid://`에서 `cubrid+pycubrid://`로 수정 ([#7](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/7)) | @yeongseon |
+| 2026-09-13 | 홈 화면 개편: 소개 문구 수정, 패키지 카드, 테스트·커버리지·릴리스 수치 표시. 문서 페이지에도 패키지 카드 적용 ([#3](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/3)) | @yeongseon |
 | 2026-09-13 | 사이트 첫 버전 ([#2](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/2)) | @yeongseon |
 
 주장을 정정하거나, 페이지를 옮기거나 없애거나, 섹션을 추가한 변경만 표에 넣는다.

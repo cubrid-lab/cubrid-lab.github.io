@@ -44,13 +44,15 @@ own releases in its repository.
   It names the commit it deployed. A merged change is not live until that run
   finishes.
 
-Changes that affected what readers saw:
+Main changes to what readers saw:
 
 | Merged | Change | Author |
 |---|---|---|
 | 2026-12-19 | Contest award on the home page ([#33](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/33)) | @yeongseon |
 | 2026-12-10 | Search descriptions for Get Started and Community, and `robots.txt` ([#37](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/37)) | @yeongseon |
+| 2026-10-25 | CUBRID Lab emblem as the site logo and favicon ([#14](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/14)) | @yeongseon |
 | 2026-09-13 | **Correction:** the SQLAlchemy example in Get Started used `cubrid+cubrid://` and now uses `cubrid+pycubrid://` ([#7](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/7)) | @yeongseon |
+| 2026-09-13 | New home page with reworded claims, package cards and a band of test, coverage and release counts; package cards on the Documentation page ([#3](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/3)) | @yeongseon |
 | 2026-09-13 | First version of the site ([#2](https://github.com/cubrid-lab/cubrid-lab.github.io/pull/2)) | @yeongseon |
 
 Add a row only when a change corrects a claim, moves or removes a page, or adds
