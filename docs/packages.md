@@ -1,10 +1,10 @@
 # Packages
 
 All repositories live in the [cubrid-lab](https://github.com/cubrid-lab)
-organization, under the MIT license. The entries below describe what each
-repository documents as of December 28, 2026. "Published" means that you can
-install it, not that it is ready for production; read the linked support
-documents for that.
+organization. The code projects listed below are under the MIT license; each one
+has a `LICENSE` file. The entries describe what each repository documents as of
+December 28, 2026. "Published" means that you can install it, not that it is
+ready for production; read the linked support documents for that.
 
 ## Python { #python-stable-on-pypi }
 
@@ -82,7 +82,7 @@ Neither project is on crates.io yet.
 | Repository | Current state |
 |---|---|
 | [cubrid-go](https://github.com/cubrid-lab/cubrid-go) | Pure-Go `database/sql` driver for CUBRID, before 1.0. CI tests CUBRID 11.4 only; other server versions are unverified. The repository also holds a GORM dialector as a separate Go module |
-| [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid) | GORM dialect for CUBRID on top of cubrid-go, before 1.0. CI tests CUBRID 11.4 only; other server versions are unverified |
+| [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid) | GORM dialect for CUBRID on top of cubrid-go, before 1.0. CI tests CUBRID 11.4 only; see its [requirements](https://github.com/cubrid-lab/gorm-cubrid#requirements) for other versions |
 
 ## TypeScript — in progress
 
