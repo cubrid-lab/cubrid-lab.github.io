@@ -85,6 +85,28 @@ before that event. Publishing permissions, existing Pages configuration and
 maintainer review remain authoritative. No live CUBRID test is implied.
 
 
+## Temporary files
+
+This site is a few Markdown pages and one deploy workflow, so run one-off
+scripts, such as a link rewrite or a content migration, outside the repository
+and commit only their result. If a temporary script, redirect or workflow has
+to be committed, its pull request states:
+
+- its purpose, its owner and the issue in this repository
+- the event after which it is reviewed, normally the first successful deploy
+  that no longer needs it
+- what must still work without it: the published pages, their URLs and the
+  sitemap
+
+After that event the owner records *remove* or *keep until …* in the issue, and
+checks `mkdocs.yml`, the workflows and the links before removing the file.
+
+**Example:** the 2026-12-28 audit in
+[#21](https://github.com/cubrid-lab/cubrid-lab.github.io/issues/21) listed the
+tracked files with their users and found nothing to remove. Record a later
+decision the same way.
+
+
 ## Issue handoff and development progress
 
 Use the issue and PR's actual state as evidence. Classification, authorization,
