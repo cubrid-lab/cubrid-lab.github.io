@@ -1,3 +1,8 @@
+---
+title: Documentation for CUBRID drivers, ORMs and tools
+description: Find the documentation of pycubrid, sqlalchemy-cubrid, the CUBRID Python cookbook, the CUBRID MCP server, and the TypeScript, Go and Rust projects.
+---
+
 # Documentation
 
 Each package ships its own documentation site, versioned and deployed from

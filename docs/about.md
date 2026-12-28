@@ -1,3 +1,8 @@
+---
+title: About the open-source CUBRID client projects
+description: Why CUBRID Lab, an independent organization, builds open-source CUBRID drivers, ORM adapters and tools, and where to reach the project.
+---
+
 # About
 
 **cubrid-lab** is an independent open-source organization building modern

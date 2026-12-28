@@ -1,3 +1,8 @@
+---
+title: Maturity and roadmap of the CUBRID client projects
+description: See which CUBRID Lab projects are stable, in beta, in progress or paused, what comes next, and how much a faster connection check gained in Python.
+---
+
 # Roadmap
 
 ## Maturity matrix
