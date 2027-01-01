@@ -55,7 +55,7 @@ its repository. This page is the hub.
 These projects have no documentation site yet; their documentation is in the
 repositories. The package catalog links them and states what works today:
 
-- [Rust packages](packages.md#rust-in-progress) — cubrid-rs workspace, sea-orm-cubrid
+- [Rust packages](packages.md#rust-in-progress) — cubrid-rs workspace, diesel-cubrid
 - [Go packages](packages.md#go-in-progress) — cubrid-go, gorm-cubrid
 - [TypeScript packages](packages.md#typescript-in-progress) — cubrid-client, drizzle-cubrid
 

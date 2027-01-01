@@ -90,10 +90,10 @@ version or a feature:
 - **cubrid-client**: [support matrix](https://github.com/cubrid-lab/cubrid-client/blob/main/docs/SUPPORT_MATRIX.md)
 - **drizzle-cubrid**: [compatibility](https://github.com/cubrid-lab/drizzle-cubrid/blob/main/docs/COMPATIBILITY.md)
 - **cubrid-rs**: [verified server support](https://github.com/cubrid-lab/cubrid-rs#verified-server-support)
-- **cubrid-go, gorm-cubrid and sea-orm-cubrid**: no support matrix. Their CI
+- **diesel-cubrid**: [support matrix](https://github.com/cubrid-lab/diesel-cubrid/blob/main/docs/SUPPORT_MATRIX.md); pre-release
+- **cubrid-go and gorm-cubrid**: no support matrix. Their CI
   ([cubrid-go](https://github.com/cubrid-lab/cubrid-go/blob/main/.github/workflows/ci.yml),
-  [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid/blob/main/.github/workflows/ci.yml),
-  [sea-orm-cubrid](https://github.com/cubrid-lab/sea-orm-cubrid/blob/main/.github/workflows/ci.yml))
+  [gorm-cubrid](https://github.com/cubrid-lab/gorm-cubrid/blob/main/.github/workflows/ci.yml))
   tests CUBRID 11.4 only
 
 ## Get started in 30 seconds
@@ -124,7 +124,7 @@ More paths — SQLAlchemy, cookbook examples, MCP — on the
 | TypeScript | drizzle-cubrid | Before 1.0, on npm |
 | Go | cubrid-go (`database/sql`), gorm-cubrid | In progress, before 1.0 |
 | Rust | cubrid-rs (protocol, client, tokio, pool) | In progress, not on crates.io |
-| Rust | sea-orm-cubrid | Experimental, development paused |
+| Rust | diesel-cubrid | Pre-release; Diesel backend built on cubrid-rs |
 
 See [Packages](packages.md) for what each one supports today and
 [Roadmap](roadmap.md) for the maturity matrix.
