@@ -80,7 +80,7 @@ Neither project is on crates.io yet.
 | Repository | Current state |
 |---|---|
 | [cubrid-rs](https://github.com/cubrid-lab/cubrid-rs) | CAS protocol codec and clients — workspace with `cubrid-protocol`, `cubrid-client` (sync), `cubrid-tokio` (async), `cubrid-pool` (connection pool). Before 1.0. See its [verified server support](https://github.com/cubrid-lab/cubrid-rs#verified-server-support) |
-| [diesel-cubrid](https://github.com/cubrid-lab/diesel-cubrid) | Pre-release Diesel backend and synchronous CUBRID connection built on cubrid-rs. Not published on crates.io. See its [support matrix](https://github.com/cubrid-lab/diesel-cubrid/blob/main/docs/SUPPORT_MATRIX.md) for verified combinations and limitations. |
+| [diesel-cubrid](https://github.com/cubrid-lab/diesel-cubrid) | Pre-release Diesel backend and synchronous CUBRID connection built on cubrid-rs. Not published on crates.io. See its [support matrix](https://github.com/cubrid-lab/diesel-cubrid/blob/main/docs/SUPPORT_MATRIX.md) for verified combinations and limitations. Updated on January 1, 2027. |
 
 ## Go — in progress
 
