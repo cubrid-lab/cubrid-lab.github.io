@@ -18,9 +18,9 @@ description: See which CUBRID Lab projects are stable, in beta, in progress or p
 | cubrid-go | Go | In progress | Before 1.0; `database/sql` driver |
 | gorm-cubrid | Go | In progress | Before 1.0; GORM dialect |
 | cubrid-rs | Rust | In progress | Not on crates.io; protocol, sync client, tokio, pool |
-| sea-orm-cubrid | Rust | Paused | Uses SeaORM's MySQL SQL generator; no CUBRID-native backend |
+| diesel-cubrid | Rust | Pre-release | Diesel backend built on cubrid-rs; not published on crates.io |
 
-States as documented by each repository on December 28, 2026. Stable is what the
+States as documented by each repository on December 28, 2026; the Rust ORM entry was updated on January 1, 2027. Stable is what the
 package itself declares on PyPI. Publication on a registry or passing CI alone
 does not make a project ready for production; [Packages](packages.md) links the
 support documents.
