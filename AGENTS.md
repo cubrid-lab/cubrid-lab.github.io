@@ -151,3 +151,26 @@ or merge gate. Keep existing repository-specific technical and safety rules.
 This repository owns **the CUBRID Lab organization's public landing site**. Issue and PR titles, bodies, ADR/design discussions and release or publication claims must start with **this repository's** affected files and observable behavior. Check site source, content inventory, accessibility, navigation and actual published deployment checks. Do not reuse the rationale, issue tracker, implementation plan, test command, supported version claim or release schedule of another CUBRID Lab repository.
 
 Other repositories may be linked as content destinations, but their issues, ADRs and release status cannot be assumed as this website's own implementation evidence. When an external link represents a real integration, specification or independent comparison, explain why it is needed and distinguish external context from locally tested evidence. Before review, scan the issue/PR title and description, contributor/agent guidance, documentation and published notes for incorrect project names or cross-language tooling. Keep the existing local CI, security and maintainer approval rules unchanged; this is a manual writing check, not an additional CI gate.
+
+## Report problems you find along the way
+
+When you find a problem outside your current task, do not fix it in the same pull request, and do not leave it only in the chat. File an issue in the repository whose files must change.
+
+1. **Ask once, before the first issue.** Ask the person you work with whether you may file the problems you find in this task as issues from their account. A yes covers the whole task. If they already asked you to file issues, do not ask again.
+2. **Check that it is real.** Open the page on current `main`, and run the command or example that it shows. A claim about how CUBRID behaves needs a real server: run it with `make try` and `make csql` in the repository that owns the behavior, for example the driver.
+3. **Search for duplicates.** Look at open and closed issues and pull requests, including merged ones. If it is already open, show the person that link instead. If a fixed problem is back, file a new issue that links the old one.
+4. **File it and show the link.** Say where the problem is, what you expected and what you saw. Say that an AI agent found it, and how you checked it.
+
+Show a draft instead of filing when the person has not said yes or when you could not check it. Mark what you did not check as "not verified". If nobody can answer, put the draft in your final report.
+
+- Worth an issue: a broken link, or a page that does not match the real behavior or the current release. Style preferences, guesses and general refactoring ideas are not.
+- File at most three issues per task, the ones that affect users most. List the others in your final report.
+- Never put a vulnerability in a public issue; follow [the organization security policy](https://github.com/cubrid-lab/.github/blob/main/SECURITY.md).
+- Leave out passwords, connection details, and private data.
+
+## Verify before you claim
+
+- Say "checked", "fixed" or "works" only for what you ran or opened in the current task. Give the commit, the command and its output, or the page you looked at.
+- Before you describe another repository, for example its version, support or behavior, open that repository's current default branch. Do not rely on text that is already here.
+- For a change that people see, look at the rendered result, not only at the source.
+- For anything that you did not check, write "not verified" and why.
